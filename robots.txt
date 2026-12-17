@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+User-agent: *
+Allow: /
+
+Sitemap: https://pratyush-n.github.io/education-should-be-free/sitemap.xml

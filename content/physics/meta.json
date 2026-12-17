@@ -1,0 +1,850 @@
+{
+ "meta": {
+  "title": "Physics",
+  "subtitle": "From units to quantum field theory",
+  "source": "TheCompleteCompendiumofPhysicsZerotoHero.pdf"
+ },
+ "parts": [
+  {
+   "id": 1,
+   "roman": "I",
+   "track": "Foundations",
+   "name": "Foundations and Classical Mechanics",
+   "chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": 2,
+   "roman": "II",
+   "track": "Foundations",
+   "name": "Analytical Mechanics, Waves and Fluids",
+   "chapters": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": 3,
+   "roman": "III",
+   "track": "Thermal & EM",
+   "name": "Thermodynamics and Statistical Mechanics",
+   "chapters": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "id": 4,
+   "roman": "IV",
+   "track": "Thermal & EM",
+   "name": "Electromagnetism and Optics",
+   "chapters": [
+    13,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "id": 5,
+   "roman": "V",
+   "track": "Quantum & Matter",
+   "name": "Relativity and Quantum Mechanics",
+   "chapters": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "id": 6,
+   "roman": "VI",
+   "track": "Quantum & Matter",
+   "name": "Condensed Matter, Nuclei and Particles",
+   "chapters": [
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "id": 7,
+   "roman": "VII",
+   "track": "Frontiers",
+   "name": "General Relativity and Cosmology",
+   "chapters": [
+    29,
+    30
+   ]
+  },
+  {
+   "id": 8,
+   "roman": "VIII",
+   "track": "Frontiers",
+   "name": "Quantum Field Theory",
+   "chapters": [
+    31,
+    32
+   ]
+  },
+  {
+   "id": 9,
+   "roman": "IX",
+   "track": "Frontiers",
+   "name": "Continuum, Plasma, Optics, Stars and Biophysics",
+   "chapters": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+   ]
+  },
+  {
+   "id": 10,
+   "roman": "X",
+   "track": "Frontiers",
+   "name": "Computation and Advanced Theory",
+   "chapters": [
+    39,
+    40,
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "id": 11,
+   "roman": "XI",
+   "track": "Mastery & Reference",
+   "name": "Derivations and Formulas",
+   "chapters": [
+    44,
+    45
+   ]
+  },
+  {
+   "id": 12,
+   "roman": "XII",
+   "track": "Mastery & Reference",
+   "name": "Problems by Subject",
+   "chapters": [
+    46,
+    47
+   ]
+  },
+  {
+   "id": 13,
+   "roman": "XIII",
+   "track": "Mastery & Reference",
+   "name": "Further Methods",
+   "chapters": [
+    48,
+    49,
+    50,
+    51
+   ]
+  },
+  {
+   "id": 14,
+   "roman": "XIV",
+   "track": "Mastery & Reference",
+   "name": "Examinations",
+   "chapters": [
+    52,
+    53,
+    54,
+    55
+   ]
+  },
+  {
+   "id": 15,
+   "roman": "XV",
+   "track": "Mastery & Reference",
+   "name": "Experiments and Further Problems",
+   "chapters": [
+    56,
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "id": 16,
+   "roman": "XVI",
+   "track": "Mastery & Reference",
+   "name": "Reference",
+   "chapters": [
+    60,
+    61,
+    62,
+    63
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "num": "1.1",
+   "file": "p1",
+   "panels": [
+    "A source (positive divergence) and a sink (negative divergence).",
+    "Rigid rotation about the origin. The curl is $\\omega\\hat{\\mathbf z}$ everywhere and the divergence is zero."
+   ]
+  },
+  {
+   "num": "2.1",
+   "file": "p2",
+   "panels": [
+    "A ball thrown at $40$ m/s. Without air $30^\\circ$ and $60^\\circ$ land in the same place. Quadratic drag halves the range and steepens the fall.",
+    "Energy during the two $45^\\circ$ flights. Without air $K+U$ is constant; drag keeps taking some away."
+   ]
+  },
+  {
+   "num": "3.1",
+   "file": "p3",
+   "panels": [
+    "The effective potential for a fixed angular momentum. The total energy decides the kind of orbit, and the dots are its turning points.",
+    "Four orbits with the same angular momentum and the same focus $M$, labeled by eccentricity."
+   ]
+  },
+  {
+   "num": "4.1",
+   "file": "p4",
+   "panels": [
+    "Forces on a block at rest on a slope. Friction and the normal force together balance the weight.",
+    "Static friction matches the applied force up to $\\mu_sN$. Once the block slips, friction drops to $\\mu_kN$ and stays there."
+   ]
+  },
+  {
+   "num": "5.1",
+   "file": "p5",
+   "panels": [
+    "Charging a capacitor through a resistor. After one time constant $RC$ the voltage has reached $63.2\\%$ of its final value.",
+    "Step response of a series RLC circuit. Critical damping settles fastest without overshooting."
+   ]
+  },
+  {
+   "num": "6.1",
+   "file": "p6",
+   "panels": [
+    "Three rays locate the image formed by a thin converging lens. With $s_o=2.5f$ the image is real, inverted and smaller.",
+    "Image distance against object distance. Moving the object inside the focal length turns the lens into a magnifying glass."
+   ]
+  },
+  {
+   "num": "7.1",
+   "file": "p7",
+   "panels": [
+    "Phase space of the pendulum. The separatrix divides swinging from going over the top.",
+    "The double well $H=\\frac{p^2}{2}-\\frac{q^2}{2}+\\frac{q^4}{4}$. Inside the figure of eight a particle stays in one well."
+   ]
+  },
+  {
+   "num": "8.1",
+   "file": "p8",
+   "panels": [
+    "Amplitude of a driven oscillator for four damping ratios. Light damping gives a tall, narrow peak just below $\\omega_0$.",
+    "The first four modes of a string fixed at both ends. Red dots are nodes."
+   ]
+  },
+  {
+   "num": "9.1",
+   "file": "p9",
+   "panels": [
+    "The logistic map $x_{n+1}=rx_n(1-x_n)$. Period doublings pile up at $r_\\infty\\approx3.57$ and chaos follows, broken by periodic windows.",
+    "The Lorenz attractor seen from the side. The orbit circles one unstable fixed point (red), then the other, and never repeats."
+   ]
+  },
+  {
+   "num": "10.1",
+   "file": "p10",
+   "panels": [
+    "A Carnot cycle for a monatomic gas with $T_c=0.6\\,T_h$. The enclosed area is the work done.",
+    "Maxwell–Boltzmann speeds in nitrogen. Heating spreads the curve out and moves it to the right."
+   ]
+  },
+  {
+   "num": "11.1",
+   "file": "p11",
+   "panels": [
+    "Average number of particles in a state. The three laws agree once $\\varepsilon-\\mu$ is a few times $k_BT$.",
+    "Heat capacity of a crystal, with $\\Theta$ the Debye or Einstein temperature. Only Debye’s model gives the observed $T^3$ law."
+   ]
+  },
+  {
+   "num": "12.1",
+   "file": "p12",
+   "panels": [
+    "Landau’s free energy. Below $T_c$ the symmetric point $m=0$ is no longer the minimum, and the system has to choose a side.",
+    "Magnetization near the critical point. The exact exponent in two dimensions is $\\frac{1}{8}$, not the mean-field $\\frac{1}{2}$."
+   ]
+  },
+  {
+   "num": "13.1",
+   "file": "p13",
+   "panels": [
+    "Field lines and equipotentials of an electric dipole. They cross at right angles everywhere.",
+    "Current in a series RLC circuit driven at frequency $\\omega$. The width of the peak between the half-power points is $\\omega_0/Q$."
+   ]
+  },
+  {
+   "num": "14.1",
+   "file": "p14",
+   "panels": [
+    "Field lines of a circular current loop, cut through its axis.",
+    "Hysteresis in a ferromagnet. $B_r$ is the field left when $H$ returns to zero, $H_c$ the field needed to remove it. The area is the energy lost per cycle and unit volume."
+   ]
+  },
+  {
+   "num": "15.1",
+   "file": "p15",
+   "panels": [
+    "Reflection from glass with $n=1.5$. Light polarized in the plane of incidence is not reflected at all at Brewster’s angle.",
+    "Radiated power against direction, for a dipole and a linear quadrupole along the axis. Each curve is scaled to the same maximum."
+   ]
+  },
+  {
+   "num": "16.1",
+   "file": "p16",
+   "panels": [
+    "Double-slit fringes with $d=4a$. The fourth fringe is missing because one slit alone sends no light there.",
+    "Transmission of a Fabry–Pérot cavity. The better the mirrors, the sharper the peaks."
+   ]
+  },
+  {
+   "num": "17.1",
+   "file": "p17",
+   "panels": [
+    "Spacetime diagram for two observers with relative velocity $0.45c$. The hyperbolas mark one and two units on everyone’s axes.",
+    "Energy against speed. Newton’s formula is within $1\\%$ below $0.1c$; the true kinetic energy grows without limit."
+   ]
+  },
+  {
+   "num": "18.1",
+   "file": "p18",
+   "panels": [
+    "The first five states of the harmonic oscillator, drawn at their energies. Shading shows $|\\psi_n|^2$, which extends past the classical turning points.",
+    "Transmission through a square barrier of width $a$. Particles tunnel below $V_0$, and above it a wide barrier is transparent only at certain energies."
+   ]
+  },
+  {
+   "num": "19.1",
+   "file": "p19",
+   "panels": [
+    "Radial probability in hydrogen. The most likely radius for $1s$ is exactly the Bohr radius $a_0$.",
+    "Energy levels of hydrogen and the first lines of three spectral series."
+   ]
+  },
+  {
+   "num": "20.1",
+   "file": "p20",
+   "panels": [
+    "Rabi oscillations of a driven two-level system. Off resonance they are faster but never complete.",
+    "Born cross-section for a screened Coulomb potential. As the screening $\\mu$ goes to zero it becomes Rutherford’s formula."
+   ]
+  },
+  {
+   "num": "21.1",
+   "file": "p21",
+   "panels": [
+    "Bound states of a finite well with $z_0=5.5$. Every crossing is one allowed value of $z=ka$.",
+    "The four wavefunctions at their energies. They leak into the walls, the highest one most."
+   ]
+  },
+  {
+   "num": "22.1",
+   "file": "p22",
+   "panels": [
+    "The Bloch sphere. Every pure state of a qubit is a point given by two angles, $|\\psi\\rangle=\\cos\\frac{\\theta}{2}|0\\rangle+e^{i\\varphi}\\sin\\frac{\\theta}{2}|1\\rangle$.",
+    "Correlation of two spins in a singlet state. In the shaded gap quantum mechanics is stronger than the straight-line local model."
+   ]
+  },
+  {
+   "num": "23.1",
+   "file": "p23",
+   "panels": [
+    "Current through a silicon diode. It grows exponentially, which on this scale looks like a switch near $0.65$ V.",
+    "Energy bands across a $p\\text{--}n$ junction in equilibrium. The Fermi level is flat, so the bands have to bend by $eV_{\\mathrm{bi}}$."
+   ]
+  },
+  {
+   "num": "24.1",
+   "file": "p24",
+   "panels": [
+    "A black hole with spin $a=0.92M$, cut through its axis. Between the horizon and the blue surface nothing can stand still. The red dots are the ring singularity.",
+    "Horizons and innermost stable circular orbits. Spin lets matter orbit much closer, provided it goes the same way round."
+   ]
+  },
+  {
+   "num": "25.1",
+   "file": "p25",
+   "panels": [
+    "Muon neutrinos turning into tau neutrinos and back, for $\\Delta m^2=2.5\\times10^{-3}\\ \\mathrm{eV}^2$. The first dip is near $500$ km/GeV.",
+    "How often a normally distributed measurement falls within one, two and three standard deviations."
+   ]
+  },
+  {
+   "num": "26.1",
+   "file": "p26",
+   "panels": [
+    "Nearly free electrons. The lattice opens a gap at the zone boundary; the dashed parabolas are free electrons.",
+    "Vibrations of a chain with two kinds of atom, here with $M=2m$. No wave can travel at frequencies inside the band."
+   ]
+  },
+  {
+   "num": "27.1",
+   "file": "p27",
+   "panels": [
+    "Density of states in a superconductor. States missing from the gap pile up at its edges.",
+    "Phase diagram of a type-II superconductor. Between the two critical fields, magnetic flux gets in as separate vortices."
+   ]
+  },
+  {
+   "num": "28.1",
+   "file": "p28",
+   "panels": [
+    "Binding energy per nucleon: measured values (dots) and the semi-empirical formula (line). Fusion and fission both move toward iron.",
+    "A decay chain $N_1\\to N_2\\to N_3$ with $\\lambda_2=0.45\\lambda_1$. $N_2$ peaks when it is made as fast as it decays, $\\lambda_1N_1=\\lambda_2N_2$."
+   ]
+  },
+  {
+   "num": "29.1",
+   "file": "p29",
+   "panels": [
+    "Effective potential around a black hole for three angular momenta, in units of $M$. Below $L=\\sqrt{12}$ there is no stable circular orbit.",
+    "Flamm’s paraboloid. Distances measured along this surface are the true radial distances around a black hole."
+   ]
+  },
+  {
+   "num": "30.1",
+   "file": "p30",
+   "panels": [
+    "Size of the universe in three models that agree today. Only dark energy makes the expansion speed up.",
+    "Energy densities as the universe grows. Radiation dominated first, then matter, and now dark energy."
+   ]
+  },
+  {
+   "num": "31.1",
+   "file": "p31",
+   "panels": [
+    "Two electrons scattering by exchanging a photon, and a correction in which the photon briefly becomes an electron–positron pair.",
+    "The strong coupling falls with energy (asymptotic freedom), while the electromagnetic one slowly rises."
+   ]
+  },
+  {
+   "num": "32.1",
+   "file": "p32",
+   "panels": [
+    "The Higgs potential. The symmetric point is unstable, and the vacuum sits somewhere on the red circle.",
+    "Everything by size and mass. Objects above the line would be black holes; below the other, quantum mechanics prevents anything so light from being confined to so small a space."
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "num": 1,
+   "title": "Units, Vectors, Fields and Fourier Analysis",
+   "part": 1,
+   "level": "Introductory"
+  },
+  {
+   "num": 2,
+   "title": "Motion, Forces, Energy and Momentum",
+   "part": 1,
+   "level": "Introductory"
+  },
+  {
+   "num": 3,
+   "title": "Rotation, Rigid Bodies and Gravitation",
+   "part": 1,
+   "level": "Introductory"
+  },
+  {
+   "num": 4,
+   "title": "Free-Body Diagrams, Friction and Statics",
+   "part": 1,
+   "level": "Introductory"
+  },
+  {
+   "num": 5,
+   "title": "Electric Circuits",
+   "part": 1,
+   "level": "Introductory"
+  },
+  {
+   "num": 6,
+   "title": "Lenses, Mirrors and Ray Tracing",
+   "part": 1,
+   "level": "Introductory"
+  },
+  {
+   "num": 7,
+   "title": "Lagrangian and Hamiltonian Mechanics",
+   "part": 2,
+   "level": "Undergraduate"
+  },
+  {
+   "num": 8,
+   "title": "Oscillations, Sound and Waves",
+   "part": 2,
+   "level": "Undergraduate"
+  },
+  {
+   "num": 9,
+   "title": "Chaos and Fluid Mechanics",
+   "part": 2,
+   "level": "Undergraduate"
+  },
+  {
+   "num": 10,
+   "title": "Heat, Kinetic Theory and Thermodynamics",
+   "part": 3,
+   "level": "Undergraduate"
+  },
+  {
+   "num": 11,
+   "title": "Statistical Mechanics and Quantum Gases",
+   "part": 3,
+   "level": "Undergraduate"
+  },
+  {
+   "num": 12,
+   "title": "Phase Transitions and Non-Equilibrium Physics",
+   "part": 3,
+   "level": "Undergraduate"
+  },
+  {
+   "num": 13,
+   "title": "Electrostatics, Dielectrics and Circuits",
+   "part": 4,
+   "level": "Undergraduate"
+  },
+  {
+   "num": 14,
+   "title": "Magnetism, Induction and Maxwell’s Equations",
+   "part": 4,
+   "level": "Undergraduate"
+  },
+  {
+   "num": 15,
+   "title": "Electromagnetic Waves and Radiation",
+   "part": 4,
+   "level": "Undergraduate"
+  },
+  {
+   "num": 16,
+   "title": "Interference, Diffraction and Matrix Optics",
+   "part": 4,
+   "level": "Undergraduate"
+  },
+  {
+   "num": 17,
+   "title": "Special Relativity",
+   "part": 5,
+   "level": "Undergraduate"
+  },
+  {
+   "num": 18,
+   "title": "Foundations of Quantum Mechanics",
+   "part": 5,
+   "level": "Undergraduate"
+  },
+  {
+   "num": 19,
+   "title": "Angular Momentum, Spin and the Hydrogen Atom",
+   "part": 5,
+   "level": "Undergraduate"
+  },
+  {
+   "num": 20,
+   "title": "Perturbation Theory, Scattering and Path Integrals",
+   "part": 5,
+   "level": "Undergraduate"
+  },
+  {
+   "num": 21,
+   "title": "The Finite Square Well",
+   "part": 5,
+   "level": "Graduate"
+  },
+  {
+   "num": 22,
+   "title": "Qubits, Entanglement and Quantum Gates",
+   "part": 5,
+   "level": "Graduate"
+  },
+  {
+   "num": 23,
+   "title": "Semiconductor Junctions",
+   "part": 5,
+   "level": "Graduate"
+  },
+  {
+   "num": 24,
+   "title": "Rotating Black Holes",
+   "part": 5,
+   "level": "Graduate"
+  },
+  {
+   "num": 25,
+   "title": "Measurement, Statistics and Neutrino Oscillations",
+   "part": 5,
+   "level": "Graduate"
+  },
+  {
+   "num": 26,
+   "title": "Crystals, Phonons and Energy Bands",
+   "part": 6,
+   "level": "Graduate"
+  },
+  {
+   "num": 27,
+   "title": "Superconductivity and Topological Matter",
+   "part": 6,
+   "level": "Graduate"
+  },
+  {
+   "num": 28,
+   "title": "Nuclear and Particle Physics",
+   "part": 6,
+   "level": "Graduate"
+  },
+  {
+   "num": 29,
+   "title": "General Relativity and Black Holes",
+   "part": 7,
+   "level": "Graduate"
+  },
+  {
+   "num": 30,
+   "title": "Cosmology",
+   "part": 7,
+   "level": "Graduate"
+  },
+  {
+   "num": 31,
+   "title": "Quantum Field Theory",
+   "part": 8,
+   "level": "Graduate"
+  },
+  {
+   "num": 32,
+   "title": "Gauge Theories and the Standard Model",
+   "part": 8,
+   "level": "Graduate"
+  },
+  {
+   "num": 33,
+   "title": "Elasticity and Seismic Waves",
+   "part": 9,
+   "level": "Graduate"
+  },
+  {
+   "num": 34,
+   "title": "Acoustics, Compressible Flow and Shock Waves",
+   "part": 9,
+   "level": "Graduate"
+  },
+  {
+   "num": 35,
+   "title": "Plasma Physics and Nuclear Fusion",
+   "part": 9,
+   "level": "Graduate"
+  },
+  {
+   "num": 36,
+   "title": "Lasers, Nonlinear Optics and Quantum Optics",
+   "part": 9,
+   "level": "Graduate"
+  },
+  {
+   "num": 37,
+   "title": "Stars and Compact Objects",
+   "part": 9,
+   "level": "Graduate"
+  },
+  {
+   "num": 38,
+   "title": "Polymers, Membranes and Molecular Motors",
+   "part": 9,
+   "level": "Graduate"
+  },
+  {
+   "num": 39,
+   "title": "Computational Physics",
+   "part": 10,
+   "level": "PhD / Research"
+  },
+  {
+   "num": 40,
+   "title": "Differential Forms, Fiber Bundles and Representations",
+   "part": 10,
+   "level": "PhD / Research"
+  },
+  {
+   "num": 41,
+   "title": "The Dirac Equation",
+   "part": 10,
+   "level": "PhD / Research"
+  },
+  {
+   "num": 42,
+   "title": "Effective Field Theory, Anomalies and Solitons",
+   "part": 10,
+   "level": "PhD / Research"
+  },
+  {
+   "num": 43,
+   "title": "Quantum Gravity and Holography",
+   "part": 10,
+   "level": "PhD / Research"
+  },
+  {
+   "num": 44,
+   "title": "Seven Derivations, Step by Step",
+   "part": 11,
+   "level": "Graduate"
+  },
+  {
+   "num": 45,
+   "title": "Formula Sheet",
+   "part": 11,
+   "level": "Graduate"
+  },
+  {
+   "num": 46,
+   "title": "Problems in Classical Physics",
+   "part": 12,
+   "level": "Graduate"
+  },
+  {
+   "num": 47,
+   "title": "Problems in Modern Physics",
+   "part": 12,
+   "level": "PhD / Research"
+  },
+  {
+   "num": 48,
+   "title": "Differential Equations and Sturm–Liouville Theory",
+   "part": 13,
+   "level": "Graduate"
+  },
+  {
+   "num": 49,
+   "title": "Moving Charges and QED Cross-Sections",
+   "part": 13,
+   "level": "Graduate"
+  },
+  {
+   "num": 50,
+   "title": "Open Quantum Systems and Spin Chains",
+   "part": 13,
+   "level": "PhD / Research"
+  },
+  {
+   "num": 51,
+   "title": "Penrose Diagrams and Thermal Field Theory",
+   "part": 13,
+   "level": "PhD / Research"
+  },
+  {
+   "num": 52,
+   "title": "Exam I: Introductory Physics",
+   "part": 14,
+   "level": "Introductory"
+  },
+  {
+   "num": 53,
+   "title": "Exam II: Undergraduate Physics",
+   "part": 14,
+   "level": "Undergraduate"
+  },
+  {
+   "num": 54,
+   "title": "Exam III: Graduate Core",
+   "part": 14,
+   "level": "Graduate"
+  },
+  {
+   "num": 55,
+   "title": "Exam IV: Theoretical Physics",
+   "part": 14,
+   "level": "PhD / Research"
+  },
+  {
+   "num": 56,
+   "title": "Vacuum, Cryogenics, Detectors and Accelerators",
+   "part": 15,
+   "level": "Graduate"
+  },
+  {
+   "num": 57,
+   "title": "Spectroscopy, Microscopy and Data Analysis",
+   "part": 15,
+   "level": "Graduate"
+  },
+  {
+   "num": 58,
+   "title": "Further Problems: Classical Physics",
+   "part": 15,
+   "level": "Introductory"
+  },
+  {
+   "num": 59,
+   "title": "Further Problems: Modern Physics",
+   "part": 15,
+   "level": "Graduate"
+  },
+  {
+   "num": 60,
+   "title": "Thirty-Six Experiments",
+   "part": 16,
+   "level": "Reference"
+  },
+  {
+   "num": 61,
+   "title": "Glossary",
+   "part": 16,
+   "level": "Reference"
+  },
+  {
+   "num": 62,
+   "title": "Special Functions, Green’s Functions and Dimensionless Numbers",
+   "part": 16,
+   "level": "Reference"
+  },
+  {
+   "num": 63,
+   "title": "Study Plan and Checklists",
+   "part": 16,
+   "level": "Reference"
+  },
+  {
+   "num": "A",
+   "title": "Appendix A: Solutions to the Problems",
+   "part": 16,
+   "level": "Reference"
+  },
+  {
+   "num": "B",
+   "title": "Appendix B: Constants, Operators and Identities",
+   "part": 16,
+   "level": "Reference"
+  }
+ ]
+}

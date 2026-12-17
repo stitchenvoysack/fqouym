@@ -1,0 +1,24 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# live tunnel address (machine-specific, changes when the tunnel restarts)
+/live-url.txt
+/.tunnel.pid
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+
+# node
+node_modules/
+
+# editors / os
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# netlify cli link (machine-specific)
+.netlify/
+
+# deploy archives
+*.zip

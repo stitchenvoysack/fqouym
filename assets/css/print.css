@@ -1,0 +1,109 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+/* The PDF editions. build/pdf.py loads this after site.css and prints the
+   result. The page is 7 x 10 in (672 x 960 px), the text area 564 px wide. */
+
+@page { size: 7in 10in; margin: 74px 54px 60px; }
+
+.book { --gut: 92px; --gap: 16px; --paper: #fff; background: #fff; font-size: 13.4px; line-height: 1.5; hyphenate-limit-chars: 7 3 3; }
+.book p, .book li { text-wrap: pretty; orphans: 2; widows: 2; }
+.book .prose { hyphens: auto; }
+.book a { color: inherit; }
+.book .tnum, .book .pg { font-variant-numeric: tabular-nums; }
+
+/* ------------------------------------------------------- cover, imprint */
+.b-cover { page: cover; position: relative; width: 100%; height: 960px; overflow: hidden; background: var(--field); color: #131313; font-family: var(--sans); }
+.b-cover svg.art { position: absolute; inset: 0; width: 100%; height: 100%; }
+.b-cover .t { position: absolute; left: 0; bottom: 118px; background: var(--field); padding: 4px 26px 12px 54px; font: 760 91px/.92 var(--sans); letter-spacing: -.052em; }
+.b-cover .s { position: absolute; left: 0; bottom: 78px; background: var(--field); padding: 5px 22px 9px 54px; font: 480 22px/1.2 var(--sans); letter-spacing: -.008em; }
+.b-cover .p { position: absolute; left: 0; top: 46px; background: var(--field); padding: 6px 22px 8px 54px; font: 700 17px/1.2 var(--sans); letter-spacing: -.01em; }
+.b-imprint { page: plain; break-before: page; min-height: 780px; display: flex; flex-direction: column; justify-content: flex-end; }
+.b-imprint h1 { font: 720 30px/1.05 var(--sans); letter-spacing: -.03em; margin-bottom: 4px; }
+.b-imprint p { max-width: 430px; margin-top: .75em; }
+.b-imprint .by { font: 460 15px/1.4 var(--sans); margin-top: 0; }
+.b-imprint .how { margin-bottom: auto; }
+.b-imprint .how h2 { font: 700 18px/1.2 var(--sans); letter-spacing: -.012em; }
+.b-imprint dl { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 9px 16px; margin-top: 16px; max-width: 520px; }
+.b-imprint dt { font: 660 11.3px/1.72 var(--sans); text-align: right; }
+
+/* ------------------------------------------------------------- contents */
+.b-toc { page: contents; break-before: page; }
+.b-toc > h1, .b-back > h1 { font: 720 36px/1.04 var(--sans); letter-spacing: -.034em; margin-bottom: 20px; }
+.b-toc h2 { font: 680 14px/1.25 var(--sans); border-bottom: 1.5px solid #131313; padding-bottom: 4px; margin: 16px 0 5px; break-after: avoid; }
+.b-toc .keep { break-inside: avoid; }
+.b-toc h1 + .keep h2 { margin-top: 0; }
+.b-toc a { display: grid; grid-template-columns: 24px minmax(0, 1fr) 30px; column-gap: 8px; }
+.b-toc a .pg { text-align: right; align-self: end; }
+.b-toc a.c { font: 620 12.6px/1.35 var(--sans); padding-top: 4.5px; break-after: avoid; }
+.b-toc a.c:last-child, .b-toc a.c:has(+ a.c) { break-after: auto; }
+.b-toc a.s { font-size: 12.2px; line-height: 1.42; color: #333; }
+.b-toc a.s .n { grid-column: 1; }
+
+/* ------------------------------------------------------------- chapters */
+.book .chapter { max-width: none; break-before: page; }
+.book .ch-head { padding: 22px 0 26px; border: 0; }
+.book .ch-head .no { font-size: 60px; top: 19px; }
+.book .ch-head h1 { font-size: 31px; line-height: 1.05; }
+.book .ch-head h1::before { content: ""; position: absolute; left: calc(-1 * (var(--gut) + var(--gap))); right: 0; top: 0; height: 7px; background: var(--field); }
+.book .ch-head p { font-size: 12.4px; margin-top: 9px; }
+.book .sec { margin-top: 32px; }
+.book .sec-head { margin-bottom: 12px; break-after: avoid; break-inside: avoid; }
+.book .sec-head h2, .book .sec-head .no { font-size: 18px; }
+.book .blk { margin-top: 1.5em; }
+.book .blk > .lab { font-size: 11.3px; line-height: 1.32; top: .28em; }
+.book .blk > .lab small { font-size: 10.6px; line-height: 1.36; }
+.book .is-pitfall > .lab svg { width: 25px; height: 25px; margin-bottom: 2px; }
+.book .is-pitfall { min-height: 44px; }
+.book .blk-title { font-size: 1.04em; break-after: avoid; }
+.book .is-intuition { background: var(--tint); padding: .7em 1em .8em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.book .is-theorem, .book .is-law { border-width: 1.5px; padding: .75em 1em .85em; break-inside: avoid; }
+.book .is-example, .book .is-problem { margin-top: 1.05em; padding-top: .85em; min-height: 42px; }
+.book .is-problem.has-tier { min-height: 56px; }
+.book .is-example > .lab, .book .is-problem > .lab { top: 1.05em; }
+.book .is-problem { break-inside: avoid; }
+.book .tier { font-size: 15px; border-top-width: 1.5px; padding-top: 7px; margin-top: 1.9em; break-after: avoid; }
+.book .answer { margin-top: .7em; padding-bottom: 0; }
+.book .answer::before { content: "Solution."; font-style: italic; float: left; margin-right: .45em; }
+.book .answer:has(> :not(p):first-child)::before { float: none; display: block; margin-bottom: .2em; break-after: avoid; }
+.book .answer .lead-in { font-size: 11.8px; }
+
+.book .eq { margin-block: .8em; break-inside: avoid; break-before: avoid; }
+.book .eq-scroll { overflow: visible; padding: 0; }
+.book .mx-wide { overflow: visible; }
+/* KaTeX puts a 2 px spacer after subscripts (for Safari) and pulls it back with
+   a margin. At the end of a line it would stick out, and Chrome then shrinks
+   every page to make room. */
+.book .katex .vlist-t2 { margin-right: 0; }
+.book .katex .vlist-s { width: 0; min-width: 0; }
+.book .fig { gap: 8px 22px; margin-block: 1.8em; break-inside: avoid; }
+.book .fig:not([data-n="1"]) { margin-left: calc(-1 * (var(--gut) + var(--gap)) * var(--out, 1)); }
+.book .sec > .fig:not([data-n="1"]), .book .chapter > .fig:not([data-n="1"]) { margin-left: 0; }
+.book .fig:not([data-n="1"]) > .lab { position: static; width: auto; text-align: left; grid-column: 1 / -1; border-top: 1px solid #dcdcda; padding-top: 6px; }
+.book .fig[data-n="1"] .panel { max-width: 330px; }
+.book .panel > span { font-size: 11.6px; }
+.book .fig figcaption p { font-size: 11.9px; line-height: 1.42; grid-template-columns: 1.2em minmax(0, 1fr); }
+.book .fig[data-n="3"] figcaption p { font-size: 11.9px; }
+.book .fig figcaption b { font-size: 11.3px; line-height: 1.5; }
+
+.book .tbl-wrap { overflow: visible; margin-block: 1.2em; }
+.book .tbl { font-size: 12.2px; line-height: 1.4; }
+.book .tbl caption, .book .tbl th { font-size: 11.3px; }
+.book .tbl th { padding: 6px 11px 5px 0; border-top-width: 1.5px; }
+.book .tbl td { padding: 6px 11px 5px 0; }
+.book .tbl td:last-child, .book .tbl th:last-child { padding-right: 0; }
+.book .tbl tr { break-inside: avoid; }
+
+/* ---------------------------------------------------- solutions, lists */
+.b-back { break-before: page; }
+.b-back .lede { margin: 0 0 6px calc(var(--gut) + var(--gap)); }
+.b-back h2.g { font: 680 16px/1.2 var(--sans); letter-spacing: -.012em; border-top: 1.5px solid #131313; padding-top: 7px; margin: 26px 0 4px calc(var(--gut) + var(--gap)); break-after: avoid; }
+.sol { position: relative; margin: 12px 0 0 calc(var(--gut) + var(--gap)); min-height: 30px; }
+.sol > .lab { position: absolute; right: calc(100% + var(--gap)); top: .2em; width: var(--gut); text-align: right; font: 640 11.3px/1.32 var(--sans); }
+.sol > .lab small { display: block; font-weight: 440; font-size: 10.6px; color: #565656; }
+.sol > .prose:nth-child(2) { margin-top: 0; }
+.sol .eq { margin-block: .65em; }
+.ent { display: grid; grid-template-columns: 168px minmax(0, 1fr) 42px; gap: 0 14px; padding: 7px 0; border-top: 1px solid #dcdcda; break-inside: avoid; }
+.ent .t { font: 620 12px/1.4 var(--sans); }
+.ent .p { text-align: right; font: 440 11.6px/1.6 var(--sans); }
+.ent .katex-display { margin: 0; text-align: left; }
+.ent .katex-display > .katex { text-align: left; }
+.b-back h2.f { font: 680 16px/1.2 var(--sans); letter-spacing: -.012em; margin: 24px 0 8px; break-after: avoid; }

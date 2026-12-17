@@ -1,0 +1,379 @@
+{
+ "meta": {
+  "title": "Mathematics",
+  "source": "TheUnabridgedEncyclopediaofMathematics.pdf"
+ },
+ "volumes": [
+  {
+   "id": 1,
+   "roman": "I",
+   "name": "Foundations and algebra",
+   "chapters": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 2,
+   "roman": "II",
+   "name": "Coordinate geometry and calculus",
+   "chapters": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": 3,
+   "roman": "III",
+   "name": "Trigonometry, vectors and probability",
+   "chapters": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "id": 4,
+   "roman": "IV",
+   "name": "Machine learning and quantitative finance",
+   "chapters": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "id": 5,
+   "roman": "V",
+   "name": "Pure mathematics and further topics",
+   "chapters": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "num": 0,
+   "title": "Arithmetic, Exponents, Algebra and Proof"
+  },
+  {
+   "num": 1,
+   "title": "Sets, Relations and Functions"
+  },
+  {
+   "num": 2,
+   "title": "Complex Numbers, Quadratics and Inequalities"
+  },
+  {
+   "num": 3,
+   "title": "Induction, Combinatorics and Series"
+  },
+  {
+   "num": 4,
+   "title": "Matrices and Determinants"
+  },
+  {
+   "num": 5,
+   "title": "Lines, Circles and Conics"
+  },
+  {
+   "num": 6,
+   "title": "Differential Calculus"
+  },
+  {
+   "num": 7,
+   "title": "Integrals, Areas and Differential Equations"
+  },
+  {
+   "num": 8,
+   "title": "Trigonometry and Its Inverse Functions"
+  },
+  {
+   "num": 9,
+   "title": "Vectors, 3D Geometry and Linear Programming"
+  },
+  {
+   "num": 10,
+   "title": "Statistics and Elementary Probability"
+  },
+  {
+   "num": 11,
+   "title": "Convexity, Duality and Algebraic Foundations"
+  },
+  {
+   "num": 12,
+   "title": "Calculus in One and Many Variables"
+  },
+  {
+   "num": 13,
+   "title": "Trigonometry, Fourier Series and Sampling"
+  },
+  {
+   "num": 14,
+   "title": "Linear Algebra, the SVD and Matrix Calculus"
+  },
+  {
+   "num": 15,
+   "title": "Probability, Markov Chains and Information Theory"
+  },
+  {
+   "num": 16,
+   "title": "Convex Optimization, Learning Theory and Portfolios"
+  },
+  {
+   "num": 17,
+   "title": "Stochastic Calculus and the Black–Scholes Equation"
+  },
+  {
+   "num": 18,
+   "title": "Numerical Analysis and Monte Carlo Methods"
+  },
+  {
+   "num": 19,
+   "title": "The Mathematics of Deep Learning and Transformers"
+  },
+  {
+   "num": 20,
+   "title": "Reinforcement Learning and Stochastic Control"
+  },
+  {
+   "num": 21,
+   "title": "Jumps, Stochastic Volatility and Yield Curves"
+  },
+  {
+   "num": 22,
+   "title": "Final Examination"
+  },
+  {
+   "num": 23,
+   "title": "Number Theory and Cryptography"
+  },
+  {
+   "num": 24,
+   "title": "Groups, Rings, Fields and Galois Theory"
+  },
+  {
+   "num": 25,
+   "title": "Graph Theory and Network Flows"
+  },
+  {
+   "num": 26,
+   "title": "Real and Functional Analysis"
+  },
+  {
+   "num": 27,
+   "title": "Complex Analysis"
+  },
+  {
+   "num": 28,
+   "title": "Topology, Differential Geometry and Lie Groups"
+  },
+  {
+   "num": 29,
+   "title": "Partial Differential Equations and Game Theory"
+  },
+  {
+   "num": 30,
+   "title": "Time Series and Kalman Filtering"
+  },
+  {
+   "num": 31,
+   "title": "Logic, Boolean Algebra and Cardinality"
+  },
+  {
+   "num": 32,
+   "title": "Calculus of Variations, Laplace Transforms and Dynamical Systems"
+  },
+  {
+   "num": 33,
+   "title": "Measure, Statistics, Martingales and Causal Inference"
+  },
+  {
+   "num": 34,
+   "title": "Algebraic Topology, Algebraic Geometry and Category Theory"
+  },
+  {
+   "num": 35,
+   "title": "Computability, Complexity and Chaos"
+  }
+ ],
+ "figures": [
+  {
+   "num": "1",
+   "file": "m1",
+   "panels": [
+    "Sine, cosine and tangent as lengths. A radius at angle $\\theta$ meets the unit circle at $(\\cos\\theta,\\sin\\theta)$ and the vertical tangent at height $\\tan\\theta$.",
+    "The inverse functions on their principal ranges. $\\arcsin$ and $\\arccos$ stop at $x=\\pm1$; $\\arctan$ is defined for every $x$ and never reaches $\\pm\\frac{\\pi}{2}$.",
+    "Multiplying complex numbers adds their arguments. The three angles in $(2+i)(5+i)(8+i)=65(1+i)$ fill exactly $\\frac{\\pi}{4}$."
+   ]
+  },
+  {
+   "num": "2",
+   "file": "m2",
+   "panels": [
+    "Jensen’s inequality for the convex function $-\\ln x$. The chord lies above the curve, and the gap between them is what the AM–GM inequality measures.",
+    "The conjugate of $f(x)=2x^2$ at slope $6$. The line $y=6x$ has to drop by $f^{*}(6)=4.5$ to become tangent, which happens at $x^{*}=1.5$.",
+    "Cauchy’s bound for $z^6+2z^4-z^3+\\frac{3}{2}z-2$. All six roots lie inside the disk of radius $1+M=3$."
+   ]
+  },
+  {
+   "num": "3",
+   "file": "m3",
+   "panels": [
+    "Taylor polynomials of $\\sin x$ about $0$. Each new term keeps the fit good a little farther out, and beyond that it is worse than useless.",
+    "Gradient descent on $f=\\frac{1}{2}(x^2+6y^2)$. A small step creeps along the valley floor; a step near the limit $\\frac{2}{L}=\\frac{1}{3}$ bounces from side to side.",
+    "The Gaussian integral. The area under $e^{-x^2}$ equals that of a rectangle of height $1$ and width $\\sqrt{\\pi}$."
+   ]
+  },
+  {
+   "num": "4",
+   "file": "m4",
+   "panels": [
+    "$3\\cos x+4\\sin x$ is a single cosine with amplitude $\\sqrt{3^2+4^2}=5$, delayed by $\\varphi=\\arctan\\frac{4}{3}$.",
+    "Aliasing. A $6$ Hz cosine sampled ten times a second gives exactly the same numbers as a $4$ Hz cosine.",
+    "Partial Fourier sums of a square wave up to harmonic $N$. The overshoot beside each jump gets narrower but not lower."
+   ]
+  },
+  {
+   "num": "5",
+   "file": "m5",
+   "panels": [
+    "The matrix $\\begin{pmatrix}1.7&0.7\\\\0.2&1.1\\end{pmatrix}$ turns the unit circle into an ellipse. Its half-axes are $\\sigma_1\\mathbf{u}_1$ and $\\sigma_2\\mathbf{u}_2$, the images of the right singular vectors (thin arrows).",
+    "Why low rank works. When singular values decay quickly, the first few (filled bars) already hold nearly all of $\\sum\\sigma_k^2$.",
+    "The Rayleigh quotient of $\\begin{pmatrix}5&2\\\\2&2\\end{pmatrix}$ in every direction. It stays between the two eigenvalues and touches each one at its eigenvector."
+   ]
+  },
+  {
+   "num": "6",
+   "file": "m6",
+   "panels": [
+    "Three densities with variance $1$ on a logarithmic scale. Four standard deviations out, Student’s $t_3$ is over ten times as likely as the normal.",
+    "Beta posteriors for a coin that lands heads $70\\%$ of the time, starting from a $\\mathrm{Beta}(2,2)$ prior. More flips give a narrower curve.",
+    "The chance that the mean of $100$ fair $\\pm1$ flips is at least $t$, with two upper bounds. At $t=0.3$ Chernoff is ten times tighter than Chebyshev."
+   ]
+  },
+  {
+   "num": "7",
+   "file": "m7",
+   "panels": [
+    "Growing the loss contours until they touch the constraint. The square has corners on the axes, so the lasso sets $w_1$ to exactly zero. The ridge solution keeps both weights.",
+    "A quadratic with condition number $\\kappa=40$. Gradient descent shrinks the error by a fixed factor each step; momentum with the best settings does far better.",
+    "Markowitz’s frontier for three assets. The best portfolios with cash lie on the line from $r_f$ that just touches it."
+   ]
+  },
+  {
+   "num": "8",
+   "file": "m8",
+   "panels": [
+    "Forty paths of geometric Brownian motion with drift $r=5\\%$ and $\\sigma=25\\%$. One is drawn in bold.",
+    "Black–Scholes value of a call struck at $100$. As expiry approaches, the curve settles onto the payoff $\\max(S-100,0)$.",
+    "Delta (solid) and gamma (dashed) of the same call. Close to expiry delta jumps from $0$ to $1$ around the strike, so gamma spikes there."
+   ]
+  },
+  {
+   "num": "9",
+   "file": "m9",
+   "panels": [
+    "Error in solving $y'=-y$ to $t=1$. On these axes a method of order $p$ is a line of slope $p$.",
+    "Estimating an integral by random sampling. The error falls only as $1/\\sqrt{N}$, but antithetic pairs start from a much smaller value.",
+    "Amplification factor of each Fourier mode in the heat equation. The explicit scheme leaves the stable band once $\\alpha>\\frac{1}{2}$; Crank–Nicolson never does."
+   ]
+  },
+  {
+   "num": "10",
+   "file": "m10",
+   "panels": [
+    "The same six logits through a softmax at three temperatures. Low temperature sharpens the choice, high temperature flattens it.",
+    "Average largest weight when a random query attends to $16$ random keys. Without the factor $1/\\sqrt{d_k}$ the softmax saturates as $d_k$ grows.",
+    "Signal size through $32$ ReLU layers of width $512$. He initialization keeps it steady; Xavier halves it at every layer."
+   ]
+  },
+  {
+   "num": "11",
+   "file": "m11",
+   "panels": [
+    "Value iteration on a random $12$-state problem. The error (dots) never falls more slowly than the contraction bound (dashed).",
+    "The clipped PPO objective for $\\varepsilon=0.2$. Once the ratio has moved far enough in the profitable direction there is nothing more to gain.",
+    "Almgren–Chriss schedules for selling a block of shares. The more the trader fears price risk, the earlier the shares are sold."
+   ]
+  },
+  {
+   "num": "12",
+   "file": "m12",
+   "panels": [
+    "Implied volatility from the SABR model. A negative correlation between price and volatility tilts the smile into the skew seen in equity markets.",
+    "CIR and Vasicek short rates driven by the same noise. The factor $\\sqrt{r_t}$ switches the CIR noise off at zero.",
+    "The three usual shapes of the yield curve, all from the Vasicek model. Only today’s short rate differs."
+   ]
+  },
+  {
+   "num": "13",
+   "file": "m13",
+   "panels": [
+    "Two clusters joined by two edges. The signs of the Fiedler vector $v_2$ split the graph where it is easiest to cut.",
+    "Laplacian spectra of three graphs with $12$ vertices. The better connected the graph, the larger $\\lambda_2$.",
+    "A maximum flow, labeled flow/capacity. The two red edges form a minimum cut with capacity $10+9=19$, the value of the flow."
+   ]
+  },
+  {
+   "num": "14",
+   "file": "m14",
+   "panels": [
+    "Closing the contour for $\\int_{-\\infty}^{\\infty}\\frac{dx}{1+x^2}$. Only the pole at $i$ is inside, so the integral is $2\\pi i\\cdot\\frac{1}{2i}=\\pi$.",
+    "Contours of $|1/(z^2+1)|$. The function is smooth everywhere except at the two poles.",
+    "The map $w=z+1/z$ sends a circle to an airfoil, and the known flow around the circle to the flow around the wing."
+   ]
+  },
+  {
+   "num": "15",
+   "file": "m15",
+   "panels": [
+    "One eighth of the unit sphere. Its three right angles add to $\\frac{3\\pi}{2}$, and the excess over $\\pi$ equals the area, $\\frac{\\pi}{2}$.",
+    "A saddle curves up in one direction and down in the other, so its Gaussian curvature is negative.",
+    "The exponential map wraps the tangent line at the identity onto the circle $SO(2)$ without stretching it."
+   ]
+  },
+  {
+   "num": "16",
+   "file": "m16",
+   "panels": [
+    "Simulated GARCH(1,1) returns with $\\alpha=0.10$ and $\\beta=0.88$. Calm and stormy periods come in clusters, and the band follows them.",
+    "Sample autocorrelations. A stationary AR(1) forgets its past as $\\varphi^k$ (dashed); a random walk hardly forgets at all.",
+    "A Kalman filter following a hidden random walk through noisy readings."
+   ]
+  },
+  {
+   "num": "17",
+   "file": "m17",
+   "panels": [
+    "Long-run behavior of $x_{n+1}=rx_n(1-x_n)$. The single fixed point splits at $r=3$, and the doublings pile up at $r_\\infty$.",
+    "The Lyapunov exponent of the same map. Nearby orbits separate wherever it is positive. The dips are the periodic windows."
+   ]
+  }
+ ]
+}
